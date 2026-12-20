@@ -1,0 +1,202 @@
+Filetype: IR signals file
+Version: 1
+#
+# Shelly irdevice: {"name":"Deutsche Telekom Magenta TV One","type":"tv","model":"MagentaTV Remote"}
+# Deutsche Telekom Magenta TV One, tested on Deutsche Telekom Magenta TV One
+#
+# Shelly ircode: {"name":"power","function":"power"}
+name: power
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 360 590 350 280 670 280 350 590 360 280 660 600 670 590 350 280 360 270 670 600 670 270 360 590 360
+#
+# Shelly ircode: {"name":"EPG","function":"input"}
+name: EPG
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 350 590 360 280 660 280 360 590 350 280 670 590 670 600 350 280 670 280 350 280 350 280 350 280 350 600 350
+#
+# Shelly ircode: {"name":"up","function":"up"}
+name: up
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 350 600 350 280 670 280 350 590 360 280 660 600 670 590 350 280 350 280 670 280 350 600 350 280 660
+#
+# Shelly ircode: {"name":"down","function":"down"}
+name: down
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 360 590 360 270 670 280 350 600 350 280 670 590 670 590 360 270 360 280 670 270 360 590 670 590 360
+#
+# Shelly ircode: {"name":"left","function":"left"}
+name: left
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 350 590 360 280 660 280 360 590 350 280 670 590 670 600 350 280 350 280 670 280 350 280 350 600 660
+#
+# Shelly ircode: {"name":"right","function":"right"}
+name: right
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 350 590 360 280 670 270 360 590 360 270 670 600 670 590 350 280 670 590 360 280 350 280 350 280 670
+#
+# Shelly ircode: {"name":"ok","function":"ok"}
+name: ok
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 350 590 360 280 670 270 360 590 360 270 670 590 680 590 350 280 350 280 670 280 350 280 350 290 350 590 350
+#
+# Shelly ircode: {"name":"back","function":"back"}
+name: back
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 360 590 360 270 670 280 360 590 350 280 670 590 670 590 360 280 670 280 350 280 350 590 670 590 360
+#
+# Shelly ircode: {"name":"home","function":"home"}
+name: home
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 350 590 360 280 670 280 350 590 360 270 670 590 680 590 670 590 670 280 350 600 670 590 350
+#
+# Shelly ircode: {"name":"menu","function":"menu"}
+name: menu
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 360 590 360 270 670 280 350 600 350 280 670 590 670 590 670 600 670 590 670 280 350 590 360
+#
+# Shelly ircode: {"name":"vol_up","function":"vol_up"}
+name: vol_up
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 350 590 360 270 670 280 350 600 350 280 670 590 670 600 350 280 660 600 350 280 670 280 350 600 350
+#
+# Shelly ircode: {"name":"vol_down","function":"vol_down"}
+name: vol_down
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 350 600 340 290 660 290 340 600 350 280 660 610 660 600 350 280 660 600 660 610 660 600 340
+#
+# Shelly ircode: {"name":"mute","function":"mute"}
+name: mute
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 350 600 340 290 660 290 340 610 340 290 660 600 660 600 660 610 660 600 340 290 660 600 350
+#
+# Shelly ircode: {"name":"ch_up","function":"ch_up"}
+name: ch_up
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 340 600 340 290 630 320 310 640 340 290 630 630 630 640 310 320 620 640 630 630 310 330 620
+#
+# Shelly ircode: {"name":"ch_down","function":"ch_down"}
+name: ch_down
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 340 610 340 290 650 290 350 600 350 280 630 640 620 640 310 320 630 630 630 320 310 640 620
+#
+# Shelly ircode: {"name":"play_pause","function":"play_pause"}
+name: play_pause
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 340 600 350 280 660 290 340 610 340 290 660 600 660 610 340 290 660 280 350 600 660 290 340 610 340
+#
+# Shelly ircode: {"name":"1","function":"custom-1"}
+name: 1
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 300 650 300 330 620 330 300 640 310 330 610 650 620 640 300 330 310 320 310 330 300 330 300 330 620 640 300
+#
+# Shelly ircode: {"name":"2","function":"custom-2"}
+name: 2
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 300 650 300 330 620 320 310 640 300 330 620 650 610 650 300 330 300 330 300 330 310 330 610 650 610
+#
+# Shelly ircode: {"name":"3","function":"custom-3"}
+name: 3
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 300 640 310 320 620 330 300 650 300 330 620 640 620 650 300 330 300 330 300 330 300 330 620 330 300 650 300
+#
+# Shelly ircode: {"name":"4","function":"custom-4"}
+name: 4
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 300 640 310 320 620 330 310 640 300 330 620 640 620 650 300 330 300 330 300 330 620 640 310 320 620
+#
+# Shelly ircode: {"name":"5","function":"custom-5"}
+name: 5
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 310 640 300 330 620 330 300 640 310 330 610 650 620 640 310 320 310 320 310 330 610 650 620 640 310
+#
+# Shelly ircode: {"name":"6","function":"custom-6"}
+name: 6
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 290 650 300 330 620 330 300 650 300 330 610 650 620 640 300 330 310 320 310 330 610 330 310 640 620
+#
+# Shelly ircode: {"name":"7","function":"custom-7"}
+name: 7
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 300 650 300 330 610 330 310 640 300 330 620 640 620 650 300 330 300 330 300 340 610 330 300 330 300 650 300
+#
+# Shelly ircode: {"name":"8","function":"custom-8"}
+name: 8
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 310 640 300 330 620 330 300 640 310 320 620 650 620 640 310 320 310 320 620 650 300 330 300 330 620
+#
+# Shelly ircode: {"name":"9","function":"custom-9"}
+name: 9
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 310 640 300 330 620 330 300 650 300 330 620 640 620 640 310 320 310 330 620 640 300 330 620 640 310
+#
+# Shelly ircode: {"name":"Info","function":"custom-10"}
+name: Info
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 310 640 300 330 620 330 300 640 310 330 620 640 620 640 310 320 620 650 620 320 310 330 300 640 310
+#
+# Shelly ircode: {"name":"0","function":"custom-11"}
+name: 0
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 310 640 310 320 620 330 310 640 300 330 620 640 620 640 310 320 310 330 620 640 620 640 620
+#
+# Shelly ircode: {"name":"Rec","function":"custom-12"}
+name: Rec
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 310 640 300 330 620 320 310 640 310 320 630 640 620 640 300 330 620 330 300 330 300 650 300 330 620
+#
